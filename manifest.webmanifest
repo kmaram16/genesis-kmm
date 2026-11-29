@@ -1,0 +1,14 @@
+{
+  "name": "GENESIS — KMM",
+  "short_name": "GENESIS",
+  "description": "5 inventions in 1: World Story, Doodle to Song, Mood Planet, Future Capsule, Idea Dice and more — by KMM.",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0f1024",
+  "theme_color": "#0f1024",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
